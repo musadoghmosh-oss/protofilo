@@ -1,4 +1,5 @@
-تفضل، انسخه من هون:
+
+
 # Mamdoh Musa Doghmosh
 
 Software Developer from Gaza, Palestine.
